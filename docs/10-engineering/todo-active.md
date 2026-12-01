@@ -1,6 +1,6 @@
 # Active TODOs
 
-> Status: Active · Last updated: 2026-11-20 · Owner: Hai Nguyen
+> Status: Active · Last updated: 2026-12-01 · Owner: Hai Nguyen
 
 Single list of open work. Agents add rows for anything they could not finish or verify; the owner prioritizes.
 
@@ -36,6 +36,7 @@ Single list of open work. Agents add rows for anything they could not finish or 
 
 ## Done (2026-11-18 restructure)
 
+- 2026-12-01: Education corrected from the owner's diploma: degree "Bachelor in Software Engineering", graduated Mar 2024 (was Apr 2024).
 - 2026-11-20: LinkedIn added to `PROFILE.socials` (owner-supplied URL) and shown on the resume; V-8 closed.
 - 2026-11-20: Werewolf Discord Bot added to the portfolio (`werewolf-discord`), first in the Personal group, with cover SVG. Open owner checks are V-15.
 - 2026-11-19: Education shows only the graduation date (owner request); V-4 (start year) closed — no longer shown.

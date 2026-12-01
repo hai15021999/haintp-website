@@ -61,9 +61,10 @@ export const RESUME: Resume = {
         {
             id: 'fptu',
             school: 'FPT University, Ho Chi Minh City',
-            degree: 'Bachelor of Software Engineering',
+            // Owner (2026-12-01): degree title and date taken from the diploma (conferred 2024-03-08).
+            degree: 'Bachelor in Software Engineering',
             // Owner (2026-11-19): show only the graduation date, not the study span.
-            graduated: '2024-04',
+            graduated: '2024-03',
             logo: 'assets/logos/logo_fptu.svg',
         },
     ],
